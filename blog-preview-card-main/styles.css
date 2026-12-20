@@ -42,7 +42,7 @@ body {
   width: clamp(279px, 50vw, 336px);
   height: clamp(173px, 50vh, 194px);
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: space-around;
   align-self: center;
 }
 
@@ -55,4 +55,8 @@ body {
   background-color: #f4d04e;
   text-align: center;
   border-radius: 5px;
+}
+
+.style-para {
+  color: #6b6b6b;
 }
