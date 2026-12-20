@@ -1,0 +1,20 @@
+body {
+  background-color: #f4d04e;
+}
+
+.illustration {
+  border-radius: 10px;
+  width: 336px;
+  height: 200px;
+}
+
+.card-container {
+  width: clamp(327px, 50vw, 387px);
+  height: clamp(501px, 50vh, 522px);
+  border-radius: 20px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
