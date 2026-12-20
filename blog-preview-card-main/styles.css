@@ -15,7 +15,6 @@ body {
   width: clamp(279px, 50vw, 336px);
   height: 200px;
   align-self: center;
-  object-fit: fill;
 }
 
 .card-container {
@@ -33,6 +32,7 @@ body {
   width: 129px;
   height: 32px;
   gap: 10px;
+  padding-left: 7%;
 }
 
 .avatar-image {
@@ -62,4 +62,9 @@ body {
 
 .style-para {
   color: #6b6b6b;
+}
+
+h5 {
+  display: flex;
+  align-items: center;
 }
