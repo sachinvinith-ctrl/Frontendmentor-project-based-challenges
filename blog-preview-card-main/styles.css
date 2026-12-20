@@ -1,20 +1,29 @@
 body {
+  height: 100vh;
   background-color: #f4d04e;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .illustration {
   border-radius: 10px;
-  width: 336px;
+  width: (336px, 100vw, 279px);
   height: 200px;
 }
 
 .card-container {
-  width: clamp(327px, 50vw, 387px);
-  height: clamp(501px, 50vh, 522px);
+  width: clamp(327px, 100vw, 387px);
+  height: clamp(501px, 100vh, 522px);
   border-radius: 20px;
   background-color: #ffffff;
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
+}
+
+.avatar-container {
+  display: flex;
+  width: 100%;
 }
