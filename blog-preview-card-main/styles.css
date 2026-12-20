@@ -12,8 +12,10 @@ body {
 
 .illustration {
   border-radius: 10px;
-  width: (336px, 100vw, 279px);
+  width: clamp(279px, 50vw, 336px);
   height: 200px;
+  align-self: center;
+  object-fit: fill;
 }
 
 .card-container {
@@ -22,13 +24,14 @@ body {
   border-radius: 20px;
   background-color: #ffffff;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   flex-direction: column;
 }
 
 .avatar-container {
   display: flex;
-  width: 100%;
+  width: 129px;
+  height: 32px;
   gap: 10px;
 }
 
@@ -40,9 +43,9 @@ body {
 .middle-card {
   display: flex;
   width: clamp(279px, 50vw, 336px);
-  height: clamp(173px, 50vh, 194px);
+  height: clamp(173px, 100vh, 194px);
   flex-direction: column;
-  justify-content: space-around;
+  justify-content: space-between;
   align-self: center;
 }
 
