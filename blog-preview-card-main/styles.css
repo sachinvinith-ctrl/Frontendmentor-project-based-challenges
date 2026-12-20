@@ -1,3 +1,7 @@
+* {
+  margin: 0px;
+}
+
 body {
   height: 100vh;
   background-color: #f4d04e;
@@ -18,12 +22,37 @@ body {
   border-radius: 20px;
   background-color: #ffffff;
   display: flex;
-  justify-content: center;
-  align-items: center;
+  justify-content: space-between;
   flex-direction: column;
 }
 
 .avatar-container {
   display: flex;
   width: 100%;
+  gap: 10px;
+}
+
+.avatar-image {
+  width: 32px;
+  height: 32px;
+}
+
+.middle-card {
+  display: flex;
+  width: clamp(279px, 50vw, 336px);
+  height: clamp(173px, 50vh, 194px);
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: center;
+}
+
+.style-learning {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 82px;
+  height: 29px;
+  background-color: #f4d04e;
+  text-align: center;
+  border-radius: 5px;
 }
