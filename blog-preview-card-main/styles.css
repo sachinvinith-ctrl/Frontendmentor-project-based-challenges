@@ -2,7 +2,13 @@
   margin: 0px;
 }
 
+@font-face {
+  font-family: "fig-tree-font";
+  src: url("assets/fonts/Figtree-VariableFont_wght.ttf");
+}
+
 body {
+  font-family: "fig-tree-font", sans-serif;
   height: 100vh;
   background-color: #f4d04e;
   display: flex;
@@ -18,11 +24,16 @@ body {
   align-self: center;
 }
 
+h3:hover {
+  color: #f4d04e;
+  cursor: default;
+}
+
 .card-container {
   width: clamp(327px, 100vw, 387px);
   height: clamp(501px, 100vh, 522px);
   border-radius: 25px;
-  border: 1px solid black;
+  border: 1.5px solid black;
   background-color: #ffffff;
   display: flex;
   justify-content: space-around;
